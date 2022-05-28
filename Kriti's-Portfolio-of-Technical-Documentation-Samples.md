@@ -9,3 +9,5 @@ Here is my documentation.
 |col1 text|col2 text|col3 text|
 
 ![This is a bird](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/1200.jpg)
+
+[kritiagarwal2609@gmail.com](mailto:kritiagarwal2609@gmail.com)
