@@ -25,6 +25,6 @@ Follow these steps to generate product overviews using Writesonic.
 
 After following these steps, you will get two AI-written outputs on the right-hand side of the screen.
 
-
+![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/1.png)
 
 
