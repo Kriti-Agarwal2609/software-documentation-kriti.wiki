@@ -26,6 +26,9 @@ Follow these steps to generate product overviews using Writesonic.
 ![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/3.png)
 
 7. Select the **Quora Answer** tool.
+
+![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/13.png)
+
 8. Enter a question in the **Question** text box.
 
 ![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/10.png)
