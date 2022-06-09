@@ -10,7 +10,7 @@ To use the calculator, you need to have the app installed on your phone.
 
 1. Unlock your phone and click on the calculator icon.
 2. Input the first number.
-3. Select the desired operation (-,+,x,/,and %)
+3. Select the desired operation (-,+,x, /,and %)
 4. Input the second number.
 5. Press = button.
 
