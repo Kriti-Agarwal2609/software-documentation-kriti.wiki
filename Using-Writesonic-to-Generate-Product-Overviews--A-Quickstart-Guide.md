@@ -27,9 +27,11 @@ Follow these steps to generate product overviews using Writesonic.
 
 7. Select the **Quora Answer** tool.
 8. Enter a question in the **Question** text box.
+
+![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/10.png)
+
 9. Enter additional information about the product in the **Information** text box.
 
-![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/0840b4fede96cb8ea95b58ab399992933cb00a1b/2.png)
 
 10. Click on **Generate Quora Answers**.
 
