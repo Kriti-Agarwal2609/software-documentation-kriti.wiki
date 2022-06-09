@@ -10,8 +10,11 @@ You need to have a Writesonic account.
 
 Follow these steps to generate product overviews using Writesonic.
 
-1. Go to app.writesonic.com.
+1. Go to https://app.writesonic.com/
 2. Enter login credentials and click **Sign In**.
+
+![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/7.png)
+
 3. Click on **New Project**.
 
 ![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/6.png)
