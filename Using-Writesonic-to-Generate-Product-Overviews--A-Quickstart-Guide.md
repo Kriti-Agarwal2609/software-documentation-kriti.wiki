@@ -10,7 +10,7 @@ You need to have a Writesonic account.
 
 Follow these steps to generate product overviews using Writesonic.
 
-1. Go to www.app.writesonic.com.
+1. Go to app.writesonic.com.
 2. Enter login credentials and click **Sign In**.
 3. Click on **New Project**.
 
