@@ -16,6 +16,9 @@ Follow these steps to generate product overviews using Writesonic.
 4. Enter a name for your project.
 5. Click on **New Project** to create your project.
 6. Go to **Writing Group** on the **New Copy** tab ribbon.
+
+![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/3.png)
+
 7. Select the **Quora Answer** tool.
 8. Enter a question in the **Question** text box.
 9. Enter additional information about the product in the **Information** text box.
