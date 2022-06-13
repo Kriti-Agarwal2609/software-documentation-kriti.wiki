@@ -38,3 +38,4 @@ Follow these steps to change your Amazon account's language from the mobile app.
 1. Click on the hamburger menu icon.
 2. Go to Settings > Country & Language > Language and select the language in your region.
 
+![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/Image4.png)
