@@ -1,6 +1,6 @@
 # Change Amazon's Default Language
 
-In case your Amazon account's language has changed to another language, say Spanish, the first step should be to ensure that your Amazon account’s default language is not set to Spanish.
+In case your Amazon account's language has changed to another language, say Spanish, the first step should be to ensure that your Amazon account’s default language is not set to Spanish. Here, we will learn how to change your Amazon account's default language if it changes to any other language.
 
 ## For PC
 
