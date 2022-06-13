@@ -10,6 +10,9 @@ Follow these steps to change your Amazon account's language on your browser.
 
 1. Click the flag symbol and select Change country/region. If your website does not open in English, then it's the link at the bottom of the drop-down card.
 2. Select your preferred country from the drop-down menu.
+
+![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/Image5.png)
+
 3. Click the Go to website button. Your browser will open a fresh Amazon browser tab in the selected country's default language.
 
 ## For Mobile App
