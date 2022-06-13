@@ -15,6 +15,8 @@ Follow these steps to change your Amazon account's language on your browser.
 
 3. Click the Go to website button. Your browser will open a fresh Amazon browser tab in the selected country's default language.
 
+![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/Image6.png)
+
 ## For Mobile App
 
 Follow these steps to change your Amazon account's language on the mobile app.
