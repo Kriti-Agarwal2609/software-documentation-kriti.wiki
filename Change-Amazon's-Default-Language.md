@@ -9,7 +9,12 @@ Follow these steps to change your Amazon account's default language on the deskt
 ### Steps
 
 1. Click the flag icon next to the search bar and choose your language from the drop-down menu.
-2. Navigate to the [Amazon Language Settings page, select your preferred language and click Save Changes.
+
+![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/Image1.png)
+
+2. Navigate to the Amazon Language Settings page, select your preferred language and click Save Changes.
+
+
 
 ## For Mobile Browser 
 
