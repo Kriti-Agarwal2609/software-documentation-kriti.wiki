@@ -24,6 +24,9 @@ Follow these steps to change your Amazon account's language from the mobile brow
 
 1. Scroll to the bottom of Amazon’s homepage and tap the globe icon.
 2. Select your preferred language and tap Save Changes.
+
+![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/Image3.png)
+
 3. Once done, Amazon will send you an email notification confirming the update in language settings.
 
 ## For Mobile App
