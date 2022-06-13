@@ -1,4 +1,4 @@
-# Change Country/ Region
+# Change Country / Region
 
 Amazon currently serves 20 countries, each with its own set of languages, prices and delivery options. If your preferred country/region on the website is set to Spain or other Spanish-speaking countries, like Mexico, Amazon will display products and pages in Spanish.
 
