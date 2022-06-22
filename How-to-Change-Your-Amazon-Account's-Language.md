@@ -7,11 +7,8 @@ Here, we will be exploring some ways to fix this problem.
 
 1. Change Amazon’s Default Language
 2. Change Country/Region
-3. Change VPN Settings
-4. Check Website Location and Language
-5. Clear Amazon’s Cookies
-6. Check Browser Language Preferences 
-7. Update Browser/App
+3. Check Website Location and Language
+4. Clear Amazon’s Cookies
 
 # Additional Help
 
