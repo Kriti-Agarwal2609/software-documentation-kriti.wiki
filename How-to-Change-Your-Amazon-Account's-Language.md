@@ -5,7 +5,7 @@ Here, we will be exploring some ways to fix this problem.
 
 # Table of Contents
 
-1. Change Amazon’s Default Language
+1. [Change Amazon's Default Language](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/wiki/Clear-Amazon's-Cookies)
 2. Change Country/Region
 3. Check Website Location and Language
 4. Clear Amazon’s Cookies
