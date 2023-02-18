@@ -4,11 +4,11 @@ This API reference provides information on the FantasyAPI, a RESTful API that al
 
 # Table Of Contents
 
-1. Endpoints
-2. Request Formats
-3. Response Formats
-4. Authentication
-5. Error Codes
+1. [Endpoints](#Endpoints)
+2. [Request Formats](#Request-Formats)
+3. [Response Formats](#Response-Formats)
+4. [Authentication](#Authentication)
+5. [Error Codes](#Error-Codes)
 
 ## Endpoints
 
@@ -32,14 +32,14 @@ This API reference provides information on the FantasyAPI, a RESTful API that al
 * **/parties/{id}/create:** Creates a new party.
 * **/parties/{id}/update:** Updates the details of a specific party.
 
-## Request Format
+## Request Formats
 
 * **Method:** The type of HTTP request (GET, POST, PUT, DELETE).
 * **URL:** The endpoint URL for the desired action.
 * **Headers:** Additional information about the request, such as the type of content being sent.
 * **Body:** The data being sent in the request, if applicable.
 
-## Response Format
+## Response Formats
 
 All responses from the FantasyAPI will be returned in JSON format and include the following elements.
 
