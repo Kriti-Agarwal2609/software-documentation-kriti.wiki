@@ -5,8 +5,9 @@ This guide provides step-by-step instructions for installing an electric oven. I
 # Table of Contents
 
 1. [Materials Needed](#Materials-Needed)
-2. [Safety Tips](#Safety-Tips)
-3. [Conclusion](#Conclusion)
+2. [Steps](#Steps)
+3. [Safety Tips](#Safety-Tips)
+4. [Conclusion](#Conclusion)
 
 # Materials Needed
 
