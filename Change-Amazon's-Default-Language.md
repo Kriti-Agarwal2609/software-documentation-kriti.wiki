@@ -10,11 +10,11 @@ Follow these steps to change your Amazon account's default language on the deskt
 
 1. Click the flag icon next to the search bar and choose your language from the drop-down menu.
 
-![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/Image1.png)
+![Image1](https://user-images.githubusercontent.com/106429267/219857682-9198024e-b1ba-4253-b57e-df04dfcb1949.png)
 
 2. Navigate to the Amazon Language Settings page, select your preferred language and click Save Changes.
 
-![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/Image2.png)
+![Image2](https://user-images.githubusercontent.com/106429267/219857692-87945821-b6d3-48e4-96e0-5400f4e7ec09.png)
 
 ## For Mobile Browser 
 
@@ -25,7 +25,7 @@ Follow these steps to change your Amazon account's language from the mobile brow
 1. Scroll to the bottom of Amazon’s homepage and tap the globe icon.
 2. Select your preferred language and tap Save Changes.
 
-![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/Image3.png)
+![Image3](https://user-images.githubusercontent.com/106429267/219857709-9fce6ec5-5339-4177-8630-79819ed086fd.png)
 
 3. Once done, Amazon will send you an email notification confirming the update in language settings.
 
@@ -38,4 +38,4 @@ Follow these steps to change your Amazon account's language from the mobile app.
 1. Click on the hamburger menu icon.
 2. Go to Settings > Country & Language > Language and select the language in your region.
 
-![](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/blob/main/Image4.png)
+![Image4](https://user-images.githubusercontent.com/106429267/219857717-80a91309-bbb3-44ec-a7c3-f14ab36287a5.png)
