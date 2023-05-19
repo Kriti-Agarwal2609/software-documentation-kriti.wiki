@@ -4,12 +4,11 @@ This is a user guide for FoodEase, a food delivery app. In this series of docume
 
 # Table of Contents
 
-1. About FoodEase
-2. Getting Started
-3. Browsing and Ordering
-4. Managing Your Account
-5. Notifications
-6. Troubleshooting
+1. [About FoodEase](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/wiki/FoodEase-Introduction)
+2. [Getting Started](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/wiki/Getting-Started-with-FoodEase)
+3. [Browsing and Ordering](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/wiki/Browsing-and-Ordering-with-FoodEase)
+4. [Managing Your Account](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/wiki/Managing-Your-Account-with-FoodEase)
+5. [Notifications and Troubleshooting](https://github.com/Kriti-Agarwal2609/software-documentation-kriti/wiki/Notifications-and-Troubleshooting-with-FoodEase)
 
 # About FoodEase
 * What is FoodEase?
