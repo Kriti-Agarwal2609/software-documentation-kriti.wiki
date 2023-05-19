@@ -29,7 +29,7 @@ The following features will help you navigate the app easily.
 
 ## Steps
 
-1. Use the bottom navigation bar to access different app sections:
+Use the bottom navigation bar to access different app sections:
 
 * Home: Browse restaurants and dishes.
 * Cart: Review and manage your current orders.
